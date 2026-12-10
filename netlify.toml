@@ -1,0 +1,18 @@
+# Passenger App: static files. All /api/* calls are sent to the Best Ride website project, which hosts the one shared backend.
+# Replace the URL below with your website's Netlify address, and add this app's domain to ALLOWED_ORIGINS there.
+[build]
+  publish = "public"
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://YOUR-BEST-RIDE-WEBSITE.netlify.app/api/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(self), camera=()"

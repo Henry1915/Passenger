@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4A1FA5">
+<title>Best Ride</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<div id="app" aria-live="polite"></div>
+<noscript>Best Ride needs JavaScript.</noscript>
+<script src="api.js"></script><script src="map.js"></script><script src="app.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(function(){})</script>
+</body></html>
